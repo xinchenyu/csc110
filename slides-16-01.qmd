@@ -14,7 +14,7 @@ df-print: kable
 Final exam 
 
 
--   Friday May 8, **6:00 - 8:00pm**, in **BIOE 100**
+-   Friday Dec 11, **3:30 - 5:30pm**, room TBD
 
 -   Bring your photo ID
 
