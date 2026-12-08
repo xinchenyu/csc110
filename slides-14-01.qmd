@@ -78,12 +78,12 @@ def total_mean(lists):
 #| echo: true
 #| eval: true
 def total_mean(lists):
-    for i in range(len(lists)): #must use for i in range(len(lists))
+    for i in range(len(lists)): #can use both
         total = None
         mean = None
         if len(lists[i]) > 0: 
             total = 0
-            for j in range(len(lists[i])): #can also use for n in lists[i]
+            for j in range(len(lists[i])): #ccan use both
                 total += lists[i][j]
             mean = total/len(lists[i])
         lists[i] = total, mean #need to use i to mutate lists

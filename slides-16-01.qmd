@@ -14,7 +14,7 @@ df-print: kable
 Final exam 
 
 
--   Friday Dec 11, **3:30 - 5:30pm**, room TBD
+-   Friday Dec 11, **3:30 - 5:30pm**, in [Biosciences East Rm 100](https://classrooms.registrar.arizona.edu/43/100)
 
 -   Bring your photo ID
 
